@@ -1,0 +1,135 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f8fbfa;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Header */
+.page-header {
+  background: linear-gradient(90deg, #008751 0%, #ffffff 50%, #0072ce 100%);
+  color: #003366;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 4px solid #008751;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 1rem;
+  margin-top: 0.4rem;
+  opacity: 0.9;
+}
+
+/* Container */
+.about-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Intro */
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.team-photo {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.intro-text h2 {
+  color: #0072ce;
+  margin-bottom: 0.5rem;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #008751;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #003366;
+}
+
+/* Message */
+.message {
+  background: #e6f4ff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.message h2 {
+  color: #0072ce;
+}
+
+.message em {
+  color: #008751;
+  font-weight: 600;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact h2 {
+  color: #003366;
+}
+
+.contact a {
+  color: #0072ce;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+}

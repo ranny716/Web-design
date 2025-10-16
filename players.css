@@ -1,0 +1,119 @@
+/* ===== General Page Setup ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f7f9fb;
+  color: #111;
+}
+
+/* ===== Header (Green-White-Blue Gradient) ===== */
+.page-header {
+  background: linear-gradient(90deg, #008751 0%, #ffffff 50%, #0072ce 100%);
+  color: #111;
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-header .overlay {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 1rem;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 1rem;
+  color: #003366;
+  font-weight: 600;
+}
+
+/* ===== Team Section ===== */
+.team {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.position-group {
+  margin-bottom: 3rem;
+}
+
+.position-group h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #0072ce;
+  border-left: 6px solid #008751;
+  padding-left: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===== Player Card ===== */
+.player-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+  overflow: hidden;
+  text-align: center;
+  transition: all 0.3s ease;
+  border-top: 4px solid #008751;
+}
+
+.player-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.player-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.player-info {
+  padding: 1rem;
+}
+
+.player-info h3 {
+  font-size: 1rem;
+  margin: 0.5rem 0 0.3rem;
+  color: #003366;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.player-info .number {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #008751;
+  margin: 0.2rem 0;
+}
+
+.player-info .country {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  margin-top: 3rem;
+}

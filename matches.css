@@ -1,0 +1,111 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f8fbfa;
+  color: #111;
+}
+
+/* Header */
+.page-header {
+  background: linear-gradient(90deg, #008751 0%, #ffffff 50%, #0072ce 100%);
+  color: #003366;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 4px solid #008751;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 1rem;
+  margin-top: 0.4rem;
+  opacity: 0.9;
+}
+
+/* Matches Container */
+.matches-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+section h2 {
+  color: #0072ce;
+  border-left: 6px solid #008751;
+  padding-left: 0.6rem;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+/* Match Cards */
+.match-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.match-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid transparent;
+  transition: 0.3s ease;
+}
+
+.match-card:hover {
+  transform: scale(1.02);
+}
+
+/* Fixtures color (green border) */
+.match-card.upcoming {
+  border-left-color: #008751;
+}
+
+/* Results color (blue border) */
+.match-card.result {
+  border-left-color: #0072ce;
+}
+
+.match-card .teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.match-card .vs,
+.match-card .score {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #003366;
+}
+
+.match-card .date {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.match-card .competition {
+  font-size: 0.85rem;
+  color: #0072ce;
+}
+
+/* Footer */
+.footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+}

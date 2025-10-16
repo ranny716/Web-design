@@ -1,0 +1,140 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f9fbfa;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Header */
+.page-header {
+  background: linear-gradient(90deg, #008751, #ffffff, #0072ce);
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: #003366;
+  border-bottom: 4px solid #008751;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.page-header p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Main container */
+.contact-container {
+  max-width: 950px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Contact info section */
+.contact-info {
+  margin-bottom: 3rem;
+}
+
+.contact-info h2 {
+  color: #0072ce;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-left: 5px solid #008751;
+  transition: 0.3s ease;
+}
+
+.info-card:hover {
+  transform: scale(1.03);
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: #003366;
+}
+
+.info-card a {
+  color: #0072ce;
+  text-decoration: none;
+}
+
+.info-card a:hover {
+  text-decoration: underline;
+}
+
+/* Form section */
+.contact-form {
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.contact-form h2 {
+  color: #008751;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #0072ce;
+  box-shadow: 0 0 4px rgba(0,114,206,0.3);
+}
+
+button {
+  background: #0072ce;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #008751;
+}
+
+/* Footer */
+.footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
